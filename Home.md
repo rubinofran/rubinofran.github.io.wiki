@@ -6,4 +6,4 @@ On the following pages we can find a list of basic utilities for every programmi
 - asd 
 
 # Otros
-[asdf](https://github.com/rubinofran){:target="_blank"}
+[asdf](https://github.com/rubinofran){:target="_blank" rel="noopener"}
