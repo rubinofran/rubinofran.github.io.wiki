@@ -20,6 +20,11 @@ On the following pages we can find a list of basic utilities for every programmi
 - slmgr /ato
 
 # Git  
+## Sobre branches   
+- asd   
+- asd   
+- asd   
+   
 ## Sobre stash   
 - Se revisa el estado de los archivos modificados con el comando "git status"   
 - Para guardar el trabajo en un stash se utiliza el comando "git stash"   
