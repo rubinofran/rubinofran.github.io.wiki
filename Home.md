@@ -22,4 +22,5 @@ On the following pages we can find a list of basic utilities for every programmi
 # Git  
 ## Sobre stash   
 - Se revisa el estado de los archivos modificados con el comando "git status"   
-- asd   
+- Para guardar el trabajo en un stash se utiliza el comando "git stash"   
+- Para volver a aplicar los cambios de un stash se utiliza el comando "git stash pop"
