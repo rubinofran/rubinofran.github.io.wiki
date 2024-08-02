@@ -21,5 +21,5 @@ On the following pages we can find a list of basic utilities for every programmi
 
 # Git  
 ## Sobre stash   
-- asd   
+- Se revisa el estado de los archivos modificados con el comando "git status"   
 - asd   
