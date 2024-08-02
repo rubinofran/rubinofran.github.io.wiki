@@ -18,3 +18,8 @@ On the following pages we can find a list of basic utilities for every programmi
 - slmgr /ipk XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 - slmgr /skms kms8.msguides.com
 - slmgr /ato
+
+# Git  
+## Sobre stash   
+- asd   
+- asd   
